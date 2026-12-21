@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dars-taqsim.uz/sitemap.xml

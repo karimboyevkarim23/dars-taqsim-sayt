@@ -1,0 +1,11 @@
+/* Faqat maketga kerak qo'shimcha; dasturning o'z uslubi dastur.css da. */
+html:not(.faol) { overflow: hidden; }
+html { scrollbar-width: thin; }
+tr[hidden] { display: none; }
+#xabar {
+  position: fixed; left: 50%; bottom: 1.5rem; z-index: 50; translate: -50% 200%; margin: 0;
+  padding: .7rem 1.2rem; border-radius: .7rem; background: #0f172a; color: #fff; font-size: .95rem; font-weight: 600;
+  width: max-content; max-width: calc(100vw - 2rem); opacity: 0; transition: translate .3s cubic-bezier(.2, .9, .3, 1), opacity .2s;
+}
+#xabar.on { translate: -50% 0; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { #xabar { transition: none; } }
