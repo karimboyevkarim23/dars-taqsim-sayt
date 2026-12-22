@@ -242,6 +242,16 @@ if (search) {
   bands.forEach((band) => spy.observe(band))
 }
 
+/* ---------- Namuna jadval: tanlangan qoidaga mos darslar ajraladi ---------- */
+const marks = $$('[data-mark]')
+marks.forEach((button) => button.addEventListener('click', () => {
+  const on = button.getAttribute('aria-pressed') !== 'true'
+  marks.forEach((other) => other.setAttribute('aria-pressed', String(on && other === button)))
+  const week = $('.week')
+  if (on) week.dataset.mark = button.dataset.mark
+  else delete week.dataset.mark
+}))
+
 /* ---------- Ko'ringanda chiqish ---------- */
 if (!calm) {
   const seen = new IntersectionObserver((entries) => {
