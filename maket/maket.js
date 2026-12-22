@@ -72,7 +72,7 @@ function toggleTheme(button) {
 }
 
 document.addEventListener('click', (event) => {
-  // Oyna ichida aylantirish faqat bosilgandan keyin ishlaydi: sahifani aylantirish to'xtab qolmasin.
+  // Telefonda oyna ichi faqat bosilgandan keyin aylanadi (maket.css).
   document.documentElement.classList.add('faol')
   const bell = document.getElementById('notifications')
   const link = event.target.closest('a')

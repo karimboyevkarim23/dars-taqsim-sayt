@@ -1,5 +1,6 @@
 /* Faqat maketga kerak qo'shimcha; dasturning o'z uslubi dastur.css da. */
-html:not(.faol) { overflow: hidden; }
+/* Sichqoncha ustida turganda aylanadi. Barmoq bilan ishlanganda avval bosiladi: sahifani surish to'xtab qolmasin. */
+@media (hover: none) { html:not(.faol) { overflow: hidden; } }
 html { scrollbar-width: thin; }
 tr[hidden] { display: none; }
 #xabar {

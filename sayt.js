@@ -15,7 +15,7 @@ const native = 'onpagereveal' in window && /^https?:/.test(location.protocol)
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a[href]')
   if (!link || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey) return
-  if (link.origin !== location.origin || !link.pathname.endsWith('.html') || link.pathname === location.pathname) return
+  if (link.origin !== location.origin || !order.includes(link.pathname) || link.pathname === location.pathname) return
   const from = order.indexOf(location.pathname)
   const to = order.indexOf(link.pathname)
   try {
